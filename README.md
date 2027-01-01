@@ -41,7 +41,7 @@ Navanitha Krishnan B 711725UAM209 navanithakrishnan.b_25am@soi.kgkite.ac.in
 Nagendra Prasath A 711725URA140 nagendraprasath.a_25ra@soi.kgkite.ac.in
 Paul Samuel 711725URA145 paulsamuel.n_25ra@soi.kgkite.ac.in
 Madhu Mitha 711725URA134 madhumitha.s_25ra@soi.kgkite.ac.in
-Rithik Roshan 711725UEC
+Rithik Roeshan R 711725UEC225 rithikroeshan.r_25ec@soi.kgkite.ac.in
 Mentor: Meera Antony
 
 ## AI-use disclosure
